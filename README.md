@@ -2,9 +2,9 @@
 
 The first iPod (2001) for the browser and as a desktop widget for Windows, modelled on its 1.3 software: menus, Now Playing, the scrubber, Clock and Brick.
 
-**[Download for Windows](https://github.com/mitchivin/ipod-original/releases/latest) · [Open live demo](https://mitchivin.github.io/ipod-original/) · [Explore in DoodleDev](https://doodledev.app/)**
+**[Download for Windows](https://github.com/mitchivin/ipod-original/releases/latest) · [Open live demo](https://mitchivin.github.io/ipod-original/) · [Explore in DoodleDev](https://doodledev.app/builds/#ipod-original)**
 
-Current release: **1.0.1**. Free to use. Works on desktop and phone.
+Current release: **1.0.7**. Free to use. Works on desktop and phone.
 
 ![iPod Original Now Playing](assets/ipod-original-playing-device-1920x1080.webp)
 
@@ -51,10 +51,14 @@ This repository hosts the live demo, its product information and release downloa
 ## Related
 
 - [DoodleDev](https://github.com/mitchivin/doodledev)
-- [iPod Classic](https://github.com/mitchivin/ipod-classic)
+- [PSP](https://github.com/mitchivin/psp)
+- [Game Boy](https://github.com/mitchivin/game-boy)
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [BUDDY](https://github.com/mitchivin/gbc-buddy)
+- [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
+- [Rugby 08](https://github.com/mitchivin/rugby08)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
 - [MitchIvin XP](https://mitchivin.com/)
 
