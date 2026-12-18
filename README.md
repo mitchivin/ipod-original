@@ -46,7 +46,7 @@ Current release: **1.0.7**. Free to use. Works on desktop and phone.
 2. Choose **Extras > Import Music** and pick songs from your computer or phone.
 3. Use the wheel and buttons to browse and control playback.
 
-This repository hosts the live demo, its product information and release downloads. The application source is not published here.
+This repository contains public product information and release downloads. The application source is not published here.
 
 ## Related
 
