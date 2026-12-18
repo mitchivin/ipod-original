@@ -6,7 +6,7 @@ The first iPod (2001) for the browser and as a desktop widget for Windows, model
 
 Current release: **1.0.7**. Free to use. Works on desktop and phone.
 
-![iPod Original Now Playing](assets/ipod-original-playing-device-1920x1080.webp)
+![iPod Original ready for your music, with No music yet on the screen](assets/ipod-original-start-device-1920x1080.webp)
 
 ## Features
 
@@ -43,8 +43,8 @@ Current release: **1.0.7**. Free to use. Works on desktop and phone.
 ### Browser
 
 1. Open the [iPod Original live demo](https://mitchivin.github.io/ipod-original/).
-2. Go to **Browse > Songs** and choose a song.
-3. Use the wheel and buttons to control playback.
+2. Choose **Extras > Import Music** and pick songs from your computer or phone.
+3. Use the wheel and buttons to browse and control playback.
 
 This repository hosts the live demo, its product information and release downloads. The application source is not published here.
 
